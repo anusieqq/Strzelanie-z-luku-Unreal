@@ -12,3 +12,12 @@ Mechanika strzelania z łuku zrealizowana w **Unreal Engine** z wykorzystaniem B
 ### Technologie
 
 Unreal Engine, Blueprinty, animacje postaci, fizyka pocisku.
+
+### Jak pobrać i otworzyć
+
+```bash
+git clone https://github.com/anusieqq/Strzelanie-z-luku-Unreal.git
+cd Strzelanie-z-luku-Unreal
+```
+
+Wymagany **Unreal Engine 5.5**. Otwórz plik `FAGK_PRO.uproject` i poczekaj na pierwsze wczytanie assetów.
